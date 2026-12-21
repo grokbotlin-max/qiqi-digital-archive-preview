@@ -1,0 +1,44 @@
+User-Agent: *
+Allow: /
+Disallow: /member
+Disallow: /member/
+Disallow: /qiqi-digital-archive-preview/member
+Disallow: /qiqi-digital-archive-preview/member/
+
+User-Agent: GPTBot
+Allow: /
+Disallow: /member
+Disallow: /member/
+Disallow: /qiqi-digital-archive-preview/member
+Disallow: /qiqi-digital-archive-preview/member/
+
+User-Agent: OAI-SearchBot
+Allow: /
+Disallow: /member
+Disallow: /member/
+Disallow: /qiqi-digital-archive-preview/member
+Disallow: /qiqi-digital-archive-preview/member/
+
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /member
+Disallow: /member/
+Disallow: /qiqi-digital-archive-preview/member
+Disallow: /qiqi-digital-archive-preview/member/
+
+User-Agent: ClaudeBot
+Allow: /
+Disallow: /member
+Disallow: /member/
+Disallow: /qiqi-digital-archive-preview/member
+Disallow: /qiqi-digital-archive-preview/member/
+
+User-Agent: Google-Extended
+Allow: /
+Disallow: /member
+Disallow: /member/
+Disallow: /qiqi-digital-archive-preview/member
+Disallow: /qiqi-digital-archive-preview/member/
+
+Host: https://grokbotlin-max.github.io/qiqi-digital-archive-preview
+Sitemap: https://grokbotlin-max.github.io/qiqi-digital-archive-preview/sitemap.xml

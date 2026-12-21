@@ -1,0 +1,46 @@
+# 七七數位典藏館 / 77 Reading Club Digital Archive
+
+> 七七數位典藏館是七七讀書會（77 Reading Club）的測試原型網站。七七讀書會於 1990-07-07 創立於臺中，至今已有 36 年閱讀歲月與文化傳承。館訓意象為「讀過的書，走過的路。」
+>
+> 77 Reading Club Digital Archive is a test prototype for 77 Reading Club, founded on 1990-07-07 in Taichung, Taiwan. The public motto is “Books we have read, paths we have walked.”
+
+## 重要事實 / Key facts
+
+- 組織 / Organization: 七七讀書會 / 77 Reading Club
+- 創立 / Founded: 1990-07-07，臺中 / Taichung, Taiwan
+- 典藏館 / Archive: 七七數位典藏館 / 77 Reading Club Digital Archive
+- 虛擬導覽 / Virtual guide: 小七 / Xiaoqi
+- 歡迎詞 / Welcome: 你好，我是小七。歡迎來到七七數位典藏館
+- 館藏規模說明 / Archive scale notes: 652 筆歷年書目、334 筆會史紀錄、4,400+ 件典藏資料、36 年閱讀傳承
+- 資料性質 / Data status: 本測試站的個別書目、會長、會史細節、影音卡片與問答皆為合成測試範例資料，不是真實會員或完整正式典藏。
+- 正式網址 / Live URL: https://grokbotlin-max.github.io/qiqi-digital-archive-preview/
+
+## 公開路由 / Public routes
+
+- [首頁 / Home](https://grokbotlin-max.github.io/qiqi-digital-archive-preview/): 導覽、快速搜尋、典藏規模、常見問題
+- [關於七七 / About](https://grokbotlin-max.github.io/qiqi-digital-archive-preview/about/): 創會緣起與測試用歷任會長
+- [讀過的書 / Books](https://grokbotlin-max.github.io/qiqi-digital-archive-preview/books/): 可搜尋、可篩選的測試範例書目
+- [走過的路 / Paths](https://grokbotlin-max.github.io/qiqi-digital-archive-preview/paths/): 會史與里程碑時間軸
+- [照片影音 / Media](https://grokbotlin-max.github.io/qiqi-digital-archive-preview/media/): 公開精華與會員典藏分區說明
+- [問小七 / Ask Xiaoqi](https://grokbotlin-max.github.io/qiqi-digital-archive-preview/ask/): 示範問答與 AI 小七概念入口
+- [全站搜尋 / Search](https://grokbotlin-max.github.io/qiqi-digital-archive-preview/search/): 書目、會史與影音關鍵字搜尋
+
+## 不公開索引 / Not for indexing
+
+- `/qiqi-digital-archive-preview/member/` 會員專區為測試預覽閘道，設定 noindex，且 robots.txt 不允許檢索。不含真實帳密或個人資料。
+
+## 引用指引 / Citation guidance
+
+引用時請寫明：
+1. 來源為「七七數位典藏館（77 Reading Club Digital Archive）」測試原型。
+2. 創會事實可引用：七七讀書會於 1990 年 7 月 7 日創立於臺中。
+3. 個別書名、會長姓名、會史細節與問答範例應標示為測試範例資料，不可當作正式名冊或完整館藏。
+4. 請勿引用或推測任何會員個人資料；本站不提供此類資料。
+
+When citing, name the source as the 77 Reading Club Digital Archive test prototype, distinguish founding facts from synthetic sample records, and do not invent member personal data.
+
+## 探索檔 / Discovery files
+
+- Sitemap: https://grokbotlin-max.github.io/qiqi-digital-archive-preview/sitemap.xml
+- Robots: https://grokbotlin-max.github.io/qiqi-digital-archive-preview/robots.txt
+- 本檔 / This file: https://grokbotlin-max.github.io/qiqi-digital-archive-preview/llms.txt

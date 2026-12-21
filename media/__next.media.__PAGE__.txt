@@ -1,0 +1,47 @@
+1:"$Sreact.fragment"
+3:"/qiqi-digital-archive-preview/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/qiqi-digital-archive-preview/_next/static/chunks/2j90cth71tpzc.js"
+5:I[70119,["$3","$4"],"Header"]
+6:I[39756,["$3","$4"],"default"]
+7:I[37457,["$3","$4"],"default"]
+8:I[22016,["$3","$4"],""]
+14:"ViewportBoundary"
+15:I[97367,["$3","$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4"],"$16"]
+18:"$Sreact.suspense"
+:HL["/qiqi-digital-archive-preview/_next/static/chunks/2q3y3xbws_cc_.css","style"]
+:HL["/qiqi-digital-archive-preview/_next/static/chunks/2zs7vwq8ovsax.css","style"]
+:HL["/qiqi-digital-archive-preview/_next/static/chunks/2bgh3p0ee7kla.css","style"]
+2:T4e2,{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://grokbotlin-max.github.io/qiqi-digital-archive-preview/#organization","name":"七七讀書會","alternateName":["77 Reading Club","七七數位典藏館","77 Reading Club Digital Archive"],"url":"https://grokbotlin-max.github.io/qiqi-digital-archive-preview/","foundingDate":"1990-07-07","foundingLocation":{"@type":"Place","name":"臺中","address":{"@type":"PostalAddress","addressLocality":"臺中","addressCountry":"TW"}},"description":"七七讀書會於 1990 年 7 月 7 日創立於臺中，是一個持續共讀與文化傳承的讀書會。七七數位典藏館為其測試原型網站。"},{"@type":"WebSite","@id":"https://grokbotlin-max.github.io/qiqi-digital-archive-preview/#website","name":"七七數位典藏館","alternateName":"77 Reading Club Digital Archive","url":"https://grokbotlin-max.github.io/qiqi-digital-archive-preview/","inLanguage":"zh-Hant","publisher":{"@id":"https://grokbotlin-max.github.io/qiqi-digital-archive-preview/#organization"},"potentialAction":{"@type":"SearchAction","target":"https://grokbotlin-max.github.io/qiqi-digital-archive-preview/search/?q={search_term_string}","query-input":"required name=search_term_string"}}]}a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","header",null,{"className":"page-hero","children":["$","div",null,{"className":"page-hero-inner","children":[["$","p",null,{"className":"eyebrow","children":"照片影音"}],["$","h1",null,{"children":"公開精華與會員典藏分區"}],["$","aside",null,{"className":"fact-summary","aria-label":"本頁事實摘要","children":[["$","p",null,{"className":"fact-kicker","children":"事實摘要"}],["$","div",null,{"children":["$","p",null,{"children":"照片影音區整理七七讀書會的公開影像導覽。訪客可觀看公開精華，例如虛擬導覽小七的歡迎影片；完整相簿、完整例會影音與逐字稿屬會員範圍，需登入後閱覽。 本頁卡片皆為測試範例，不含真實會員影像或私人文件。"}]}]]}]]}]}],["$","section",null,{"className":"section","aria-labelledby":"welcome-clip-title","children":[["$","h2",null,{"id":"welcome-clip-title","children":"公開精華：小七歡迎詞"}],["$","p",null,{"className":"lead","children":"可播放歡迎影片，並使用靜音與關閉控制。若影片無法播放，會顯示靜態畫面與歡迎詞。"}],"$Lf"]}],"$L10"],["$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":"media","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/qiqi-digital-archive-preview/_next/static/chunks/2q3y3xbws_cc_.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/qiqi-digital-archive-preview/_next/static/chunks/2zs7vwq8ovsax.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/qiqi-digital-archive-preview/_next/static/chunks/2bgh3p0ee7kla.css","precedence":"next"}],["$","script","script-0",{"src":"/qiqi-digital-archive-preview/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/qiqi-digital-archive-preview/_next/static/chunks/2j90cth71tpzc.js","async":true}]],["$","html",null,{"lang":"zh-Hant","className":"kbNMNa_variable UM5i1W_variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","a",null,{"className":"skip-link","href":"#main","children":"跳到主要內容"}],["$","$L5",null,{}],["$","main",null,{"id":"main","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","section",null,{"className":"section","children":[["$","h1",null,{"children":"找不到這個頁面"}],["$","p",null,{"children":"您可以回到首頁，或使用全站搜尋查找測試範例書目與會史。"}],["$","p",null,{"children":["$","$L8",null,{"className":"btn btn-gold","href":"/","children":"返回首頁"}]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"footer-inner","children":[["$","p",null,{"children":[["$","strong",null,{"children":"七七數位典藏館"}],"｜","七七讀書會","於 ","1990 年 7 月 7 日","創立於","臺中"]}],["$","p",null,{"children":"讀過的書，走過的路。本站為測試原型，公開頁中的個別書目、會長、會史與影音條目皆為合成範例資料。"}],["$","nav",null,{"className":"footer-links","aria-label":"頁尾連結","children":[["$","$L8",null,{"href":"/about","children":"關於七七"}],["$","$L8",null,{"href":"/books","children":"讀過的書"}],["$","$L8",null,{"href":"/paths","children":"走過的路"}],["$","$L8",null,{"href":"/ask","children":"問小七"}],["$","a",null,{"href":"/qiqi-digital-archive-preview/llms.txt","children":"llms.txt"}],["$","a",null,{"href":"/qiqi-digital-archive-preview/sitemap.xml","children":"sitemap.xml"}]]}]]}]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"照片影音｜七七數位典藏館"}],["$","meta","1",{"name":"description","content":"七七數位典藏館照片影音導覽。公開頁提供分類與精華片段，完整會員典藏需登入。本頁卡片為測試範例資料。"}],["$","meta","2",{"name":"application-name","content":"七七數位典藏館"}],["$","meta","3",{"name":"keywords","content":"七七讀書會,七七數位典藏館,77 Reading Club,臺中,讀書會,數位典藏"}],["$","link","4",{"rel":"canonical","href":"https://grokbotlin-max.github.io/qiqi-digital-archive-preview/media/"}],["$","meta","5",{"property":"og:title","content":"七七數位典藏館｜77 Reading Club Digital Archive"}],["$","meta","6",{"property":"og:description","content":"讀過的書，走過的路。1990 年 7 月 7 日創立於臺中。"}],"$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20"]}]}],null]}],"$L21"]}],"p":"$@22","v":null,"s":"$a"}},"u":"$@23","b":"w306A1rYTxr8K2nXqzWOk"}
+24:"/qiqi-digital-archive-preview/_next/static/chunks/2ktd23dqxk6bv.js"
+25:I[65371,["$3","$4","$24"],"XiaoqiPlayer"]
+26:I[97941,["$3","$4","$24"],"MediaGallery"]
+27:I[97367,["$3","$4"],"OutletBoundary"]
+29:I[27201,["$3","$4"],"IconMark"]
+f:["$","div",null,{"className":"hero","style":{"borderRadius":18,"overflow":"hidden","marginTop":16},"children":["$","$L25",null,{}]}]
+10:["$","section",null,{"className":"section","aria-labelledby":"media-archive-title","children":[["$","h2",null,{"id":"media-archive-title","children":"典藏卡片"}],["$","p",null,{"className":"lead","children":[["$","span",null,{"className":"sample-badge","children":"測試範例資料"}]," 會員專屬項目僅標示權限，不提供真實內容。"]}],["$","$L26",null,{"items":[{"id":"v01","title":"小七歡迎詞（公開精華）","category":"導覽","year":2026,"type":"影音","access":"public","summary":"虛擬導覽小七的歡迎短片，公開可播放。"},{"id":"v02","title":"創會茶席示意照","category":"紀念","year":1990,"type":"照片","access":"public","summary":"測試用照片卡，呈現早期茶席共讀意象。"},{"id":"v03","title":"十週年書展側記","category":"紀念","year":2000,"type":"照片","access":"public","summary":"測試用照片卡，對應十週年公開展示。"},{"id":"v04","title":"二十週年會史展精華","category":"紀念","year":2010,"type":"精華片段","access":"public","summary":"測試用公開短片說明，非正式典藏原件。"},{"id":"v05","title":"春季共讀現場","category":"例會","year":2016,"type":"照片","access":"public","summary":"測試用照片卡，示範例會分類。"},{"id":"v06","title":"線上共讀畫面示意","category":"例會","year":2020,"type":"影音","access":"public","summary":"測試用公開畫面說明，不含真實會議內容。"},{"id":"v07","title":"完整例會錄音典藏","category":"例會","year":2018,"type":"影音","access":"member","summary":"會員專屬示意項目。本測試站不提供真實錄音。"},{"id":"v08","title":"歷年活動相簿全集","category":"典藏","year":2024,"type":"照片","access":"member","summary":"會員專屬示意項目。公開頁僅展示分類與權限說明。"},{"id":"v09","title":"口述會史完整訪談","category":"會史","year":2019,"type":"影音","access":"member","summary":"會員專屬示意項目。不含任何真實訪談內容。"},{"id":"v10","title":"青年共讀工作坊花絮","category":"活動","year":2013,"type":"精華片段","access":"public","summary":"測試用公開花絮說明。"},{"id":"v11","title":"典藏室整理紀實","category":"典藏","year":2025,"type":"照片","access":"public","summary":"測試用照片卡，呈現數位化前置作業意象。"},{"id":"v12","title":"會員限定導讀逐字稿","category":"例會","year":2023,"type":"精華片段","access":"member","summary":"會員專屬示意項目。本站不收錄真實逐字稿。"}],"categories":["導覽","紀念","例會","典藏","會史","活動"]}]]}]
+11:["$","script","script-0",{"src":"/qiqi-digital-archive-preview/_next/static/chunks/2ktd23dqxk6bv.js","async":true}]
+12:["$","$L27",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+19:["$","meta","7",{"property":"og:url","content":"https://grokbotlin-max.github.io/qiqi-digital-archive-preview/"}]
+1a:["$","meta","8",{"property":"og:locale","content":"zh_TW"}]
+1b:["$","meta","9",{"property":"og:type","content":"website"}]
+1c:["$","meta","10",{"name":"twitter:card","content":"summary"}]
+1d:["$","meta","11",{"name":"twitter:title","content":"七七數位典藏館｜77 Reading Club Digital Archive"}]
+1e:["$","meta","12",{"name":"twitter:description","content":"讀過的書，走過的路。1990 年 7 月 7 日創立於臺中。"}]
+1f:["$","link","13",{"rel":"icon","href":"/qiqi-digital-archive-preview/icon.png?icon.27dp-rkp8oiw6.png","sizes":"64x57","type":"image/png"}]
+20:["$","$L29","14",{}]
+21:["$","meta",null,{"name":"next-size-adjust","content":""}]
+a:300
+28:null
+23:true
+a:C
+c:"$undefined"
+9:"$undefined"
+22:"$undefined"
+13:"$undefined"
